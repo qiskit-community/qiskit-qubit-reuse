@@ -37,10 +37,9 @@ setup(
     long_description=README,
     long_description_content_type="text/markdown",
     author="Raynel Sanchez and Danielle Odigie",
-    license="Apache 2.0",
+    license_expression="Apache-2.0",
     classifiers=[
         "Environment :: Console",
-        "License :: OSI Approved :: Apache Software License",
         "Intended Audience :: Developers",
         "Intended Audience :: Science/Research",
         "Operating System :: Microsoft :: Windows",
